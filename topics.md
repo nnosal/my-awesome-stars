@@ -397,7 +397,7 @@
 - [eclipse-theia/theia](https://github.com/eclipse-theia/theia) - Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.
 - [devsy-org/devsy](https://github.com/devsy-org/devsy) - Deploy secure local and cloud environments for developers and agents
 - [Higangssh/homebutler](https://github.com/Higangssh/homebutler) - 🏠 Tells you what changed on your server — only what's worth telling. Single Go binary, no database, nothing running on the machines it watches. MCP server built in.
-- [mynaparrot/plugNmeet-server](https://github.com/mynaparrot/plugNmeet-server) - Open-source, self-hosted video conferencing on LiveKit. Scalable, customizable, AI-powered — embed into any website or app.
+- [mynaparrot/plugNmeet](https://github.com/mynaparrot/plugNmeet) - Open-source, self-hosted video conferencing on LiveKit. Scalable, customizable, AI-powered — embed into any website or app.
 - [iii-hq/iii](https://github.com/iii-hq/iii) - Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [treeverse/dvc](https://github.com/treeverse/dvc) - 🦉 Data Versioning and ML Experiments
@@ -489,7 +489,7 @@
 ## ai-agent 
 
 - [presenton/presenton](https://github.com/presenton/presenton) - Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)
-- [mynaparrot/plugNmeet-server](https://github.com/mynaparrot/plugNmeet-server) - Open-source, self-hosted video conferencing on LiveKit. Scalable, customizable, AI-powered — embed into any website or app.
+- [mynaparrot/plugNmeet](https://github.com/mynaparrot/plugNmeet) - Open-source, self-hosted video conferencing on LiveKit. Scalable, customizable, AI-powered — embed into any website or app.
 - [noemica-io/open-claude-in-chrome](https://github.com/noemica-io/open-claude-in-chrome) - Claude in Chrome, reverse-engineered and open-source. No domain blocklist. Any Chromium browser. Same 18 MCP tools, same performance.
 - [YV17labs/GhostDesk](https://github.com/YV17labs/GhostDesk) - Give any AI agent a full desktop — it sees the screen, clicks, types, and runs apps like a human. Automate anything with a UI: browsers, legacy software, internal tools. No API needed. One Docker comm
 - [PabloNAX/ultracode-skill](https://github.com/PabloNAX/ultracode-skill) - Codex-first Ultracode skill for dynamic coding workflows
